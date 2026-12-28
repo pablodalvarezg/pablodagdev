@@ -49,7 +49,8 @@ export function ContributionGraph({ days, locale }: { days: ContributionDay[]; l
   const counted = (n: number, one: TranslationKey, other: TranslationKey) =>
     t(plural.select(n) === 'one' ? one : other);
 
-  const recent = days.slice(-DAYS);
+  // The last entry is today, still in progress: the window ends on yesterday.
+  const recent = days.slice(-DAYS - 1, -1);
   const total = recent.reduce((sum, day) => sum + day.count, 0);
   // Over the whole year, because that is what GitHub's levels are cut from.
   const ranges = levelRanges(days);

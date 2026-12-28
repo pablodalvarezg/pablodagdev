@@ -54,10 +54,12 @@ production builds too, so a token set only for Production fails every pull
 request preview.
 
 The graph is fetched at build time, so it is as old as the last deploy.
-`.github/workflows/daily-rebuild.yml` redeploys once a day by calling a Vercel
-deploy hook, stored as the repository secret `VERCEL_DEPLOY_HOOK`. GitHub pauses
-scheduled workflows after 60 days without commits; re-enable it from the
-Actions tab if that happens.
+It ends on yesterday, the last finished day.
+`.github/workflows/daily-rebuild.yml` redeploys daily at 09:00 EST by calling a
+Vercel deploy hook, stored as the repository secret `VERCEL_DEPLOY_HOOK`;
+without that secret every run fails and the graph freezes. GitHub pauses
+scheduled workflows after 60 days without commits, so each successful run
+re-enables its own workflow to restart that count.
 
 **There is no canonical or hreflang tag yet**, and no `SITE_URL`. Pages carry a
 title and a description and nothing else; the `seo` module that adds the rest

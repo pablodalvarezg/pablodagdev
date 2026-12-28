@@ -2,15 +2,17 @@
 # deploy. This redeploys once a day through a Vercel deploy hook; Vercel's own
 # cron cannot, because it calls functions rather than starting builds.
 #
-# Late evening in Buenos Aires, so the day the graph ends on is nearly over:
-# a run at night would end it on a day only a few hours old, near-empty for the
-# next 24 hours. An hour of slack before midnight absorbs GitHub's cron delays.
+# The graph ends on yesterday, so any time after midnight shows a finished day.
+# GitHub can start scheduled runs hours late; the day shown is the same.
 name: Daily rebuild
 
 on:
   schedule:
-    - cron: '0 2 * * *' # 23:00 in Buenos Aires
+    - cron: '0 14 * * *' # 09:00 EST, 11:00 in Buenos Aires
   workflow_dispatch:
+
+permissions:
+  actions: write # only for the last step
 
 jobs:
   deploy:
@@ -19,3 +21,9 @@ jobs:
       - run: curl --fail --silent --show-error -X POST "$DEPLOY_HOOK"
         env:
           DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+      # GitHub disables scheduled workflows after 60 days without commits;
+      # enabling it again restarts that count.
+      - run: gh workflow enable daily-rebuild.yml
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
