@@ -6,7 +6,10 @@ export function About({ locale }: { locale: Locale }) {
 
   return (
     <Section id="about" eyebrow={t('about.eyebrow')} title={t('about.title')}>
-      <p className="max-w-prose text-lg text-pretty">{t('about.body')}</p>
+      <div className="flex max-w-prose flex-col gap-4 text-lg text-pretty">
+        <p>{t('about.body')}</p>
+        <p>{t('about.personal')}</p>
+      </div>
     </Section>
   );
 }
