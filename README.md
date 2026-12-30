@@ -1,6 +1,6 @@
 # pablodagdev
 
-Portfolio of Pablo Álvarez Graña, full-stack and low/no-code developer in Buenos
+Portfolio of Pablo Álvarez Graña, full stack and software developer in Buenos
 Aires. A Next.js site in English and Spanish, built as a static export: every
 page is plain HTML with the content already in it, and each project gets a page
 that doubles as its case study, styled by its own theme.

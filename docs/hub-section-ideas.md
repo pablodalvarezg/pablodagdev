@@ -11,7 +11,7 @@ Todas son contenido estático: ninguna agrega infraestructura.
 
 Una franja corta, arriba de _Trabajo_, con tres o cuatro cifras verificables:
 
-- Assisted Living: tráfico del sitio duplicado en tres meses.
+- Assisted Living: tráfico del sitio aumentado en un 50% en tres meses.
 - STM: de cero a beta en vivo en cuatro semanas.
 - Type Matrix: 279 tests unitarios, construido en una semana.
 

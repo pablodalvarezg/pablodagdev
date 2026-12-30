@@ -17,7 +17,7 @@
 
 ## 1. Sobre el dueño del portfolio
 
-**Pablo Daniel Álvarez Graña** — Full-Stack & Low/No-Code Developer, Buenos Aires, Argentina.
+**Pablo Daniel Álvarez Graña** — Full Stack & Software Developer, Buenos Aires, Argentina.
 
 - Email: pablo.alvarez4284@gmail.com
 - LinkedIn: https://www.linkedin.com/in/pablodalvarezg
@@ -32,8 +32,8 @@
 
 | Período | Empresa / Rol | Puntos a destacar |
 |---|---|---|
-| 07/2025 – hoy | Assisted Living Magazine — Tech Lead & Full-Stack Developer | Ascendido a Tech Lead en 06/2026 sin dejar de desarrollar. **Duplicó el tráfico del sitio en tres meses** mejorando la calidad de los datos y generando perfiles de forma algorítmica. Features desde Figma, herramientas internas, SEO técnico, pipelines de datos |
-| 10/2024 – 07/2025 | Sidetool — Full-Stack & Low/No-Code Developer | Apps completas desde cero, APIs a medida, integración de IA, gestión de bases SQL/NoSQL |
+| 07/2025 – hoy | Assisted Living Magazine — Tech Lead & Software Developer | Ascendido a Tech Lead en 06/2026 sin dejar de desarrollar. **Aumentó en un 50% el tráfico del sitio en tres meses** mejorando la calidad de los datos y generando perfiles de forma algorítmica. Features desde Figma, herramientas internas, SEO técnico, pipelines de datos |
+| 10/2024 – 07/2025 | Sidetool — Software Developer | Apps completas desde cero, APIs a medida, integración de IA, gestión de bases SQL/NoSQL |
 | 07/2023 – 10/2024 | Activa Soluciones IT — Consultor Odoo | Implementación funcional y técnica de Odoo (Python, XML, JS); soporte Softland con SQL Server y PostgreSQL |
 | 01/2022 – hoy | Freelance — Web Developer | React, Node/Express, WordPress, Retool |
 
@@ -131,7 +131,7 @@ draft: boolean
 ### Páginas / secciones
 
 1. **Hero** — nombre, propuesta de valor en una línea, CTA a contacto.
-2. **Qué hago** — 5 bloques: Full-Stack (MERN) · Data & SQL · Low/No-Code & Automatización · ERP (Odoo) · IA aplicada y SEO técnico.
+2. **Qué hago** — 5 bloques: Full Stack (MERN) · Data & SQL · Low/No-Code & Automatización · ERP (Odoo) · IA aplicada y SEO técnico.
 3. **Experiencia** — línea de tiempo con la tabla de la sección 1.
 4. **Trabajo** — una sola grilla. Arriba lo que ya existe y tiene case study, empezando por STM; después los mundos de la sección 5, cada uno en "Próximamente" hasta que el proyecto exista.
 5. **Actividad** — el gráfico de contribuciones de GitHub de `pablodalvarezg`, leído en el build y refrescado por un rebuild diario.

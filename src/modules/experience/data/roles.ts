@@ -11,14 +11,14 @@ const ROLES: readonly Role[] = [
     // One tenure, not two: the Tech Lead promotion in 06/2026 added the team to
     // the same job rather than replacing it, so it is one bar and the date lives
     // in the summary.
-    title: 'Tech Lead & Full-Stack Developer',
+    title: 'Tech Lead & Software Developer',
     start: '2025-07',
     end: null,
   },
   {
     id: 'sidetool',
     company: 'Sidetool',
-    title: 'Full-Stack & Low/No-Code Developer',
+    title: 'Software Developer',
     start: '2024-10',
     end: '2025-07',
   },
