@@ -1,5 +1,11 @@
 /** Registry of timeline entries; the ids key their copy in the dictionaries. */
-export const ROLE_IDS = ['assisted-living', 'sidetool', 'activa', 'freelance'] as const;
+export const ROLE_IDS = [
+  'assisted-living',
+  'assisted-living-lead',
+  'sidetool',
+  'activa',
+  'freelance',
+] as const;
 
 export type RoleId = (typeof ROLE_IDS)[number];
 

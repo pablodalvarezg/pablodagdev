@@ -64,7 +64,9 @@ const en = {
   'experience.title': 'Where I learned all this',
   'experience.present': 'present',
   'experience.assisted-living.summary':
-    'Leading the engineering team since June 2026; increased site traffic by 50% in three months by improving data quality and creating algorithmically generated profiles. Develop new features from Figma designs to increase traffic, user interaction and time on site. Build internal tools and scripts that periodically enrich the database, supporting lead generation and customer targeting. Designed a scoring system that rates listing completeness and worked on JSON-LD structured data. Support the live website, from bug fixes to performance improvements, keeping it stable and consistent.',
+    'Develop new features from Figma designs, build internal tools and data scripts, and support the live website, from bug fixes to performance improvements.',
+  'experience.assisted-living-lead.summary':
+    'Led the engineering team from June to September 2026; increased site traffic by 50% in three months by improving data quality and creating algorithmically generated profiles. Developed new features from Figma designs to increase traffic, user interaction and time on site. Built internal tools and scripts that periodically enrich the database, supporting lead generation and customer targeting. Designed a scoring system that rates listing completeness and worked on JSON-LD structured data.',
   'experience.sidetool.summary':
     'Built client solutions from scratch, from features to entire apps, with custom APIs and AI integration. Supported live and ongoing projects; managed and improved SQL and NoSQL databases.',
   'experience.activa.summary':
@@ -75,7 +77,7 @@ const en = {
   'about.eyebrow': 'About',
   'about.title': 'Who is behind this',
   'about.body':
-    'Software Developer and Tech Lead in Buenos Aires, with 4+ years of experience building web applications, internal tools and custom APIs with TypeScript, React, Next.js, Node.js and SQL. I currently lead the engineering team of a senior living directory, where data quality work and algorithmically generated profiles increased site traffic by 50% in three months. I also work with AI integration, automation and low-code tools like Retool and Bubble.',
+    'Software Developer in Buenos Aires, with 4+ years of experience building web applications, internal tools and custom APIs with TypeScript, React, Next.js, Node.js and SQL. I currently work on a senior living directory, where I also led the engineering team in 2026, and where data quality work and algorithmically generated profiles increased site traffic by 50% in three months. I also work with AI integration, automation and low-code tools like Retool and Bubble.',
   'about.personal':
     "I trained at Coderhouse and work in English at a C1 level. Away from the keyboard I play padel, collect trading cards and board games, and keep a long-running interest in Japanese culture, cyberpunk aesthetics and sports cars. It's very likely that you'll find some (if not most) of these themes present in my side projects!",
 
@@ -185,7 +187,9 @@ const es: Record<TranslationKey, string> = {
   'experience.title': 'Dónde aprendí todo esto',
   'experience.present': 'hoy',
   'experience.assisted-living.summary':
-    'Lidero el equipo de ingeniería desde junio de 2026; aumenté en un 50% el tráfico del sitio en tres meses mejorando la calidad de los datos y creando perfiles generados algorítmicamente. Desarrollo features nuevas a partir de diseños de Figma para aumentar el tráfico, la interacción y el tiempo en el sitio. Construyo herramientas internas y scripts que enriquecen la base de datos periódicamente, como apoyo a la generación de leads y la segmentación de clientes. Diseñé un sistema de puntaje que mide qué tan completa está cada ficha y trabajé en los datos estructurados JSON-LD. Doy soporte al sitio en vivo, desde corrección de bugs hasta mejoras de performance, para mantenerlo estable y consistente.',
+    'Desarrollo features nuevas a partir de diseños de Figma, construyo herramientas internas y scripts de datos, y doy soporte al sitio en vivo, desde corrección de bugs hasta mejoras de performance.',
+  'experience.assisted-living-lead.summary':
+    'Lideré el equipo de ingeniería de junio a septiembre de 2026; aumenté en un 50% el tráfico del sitio en tres meses mejorando la calidad de los datos y creando perfiles generados algorítmicamente. Desarrollé features nuevas a partir de diseños de Figma para aumentar el tráfico, la interacción y el tiempo en el sitio. Construí herramientas internas y scripts que enriquecen la base de datos periódicamente, como apoyo a la generación de leads y la segmentación de clientes. Diseñé un sistema de puntaje que mide qué tan completa está cada ficha y trabajé en los datos estructurados JSON-LD.',
   'experience.sidetool.summary':
     'Construí soluciones para clientes desde cero, desde features hasta apps enteras, con APIs a medida e integración de IA. Di soporte a proyectos en vivo y en curso; administré y mejoré bases de datos SQL y NoSQL.',
   'experience.activa.summary':
@@ -196,7 +200,7 @@ const es: Record<TranslationKey, string> = {
   'about.eyebrow': 'Sobre mí',
   'about.title': 'Quién está atrás de esto',
   'about.body':
-    'Desarrollador de software y Tech Lead en Buenos Aires, con más de 4 años de experiencia construyendo aplicaciones web, herramientas internas y APIs a medida con TypeScript, React, Next.js, Node.js y SQL. Hoy lidero el equipo de ingeniería de un directorio de residencias para adultos mayores, donde el trabajo sobre la calidad de los datos y los perfiles generados algorítmicamente aumentaron en un 50% el tráfico del sitio en tres meses. También trabajo con integración de IA, automatización y herramientas low-code como Retool y Bubble.',
+    'Desarrollador de software en Buenos Aires, con más de 4 años de experiencia construyendo aplicaciones web, herramientas internas y APIs a medida con TypeScript, React, Next.js, Node.js y SQL. Hoy trabajo en un directorio de residencias para adultos mayores, donde también lideré el equipo de ingeniería en 2026, y donde el trabajo sobre la calidad de los datos y los perfiles generados algorítmicamente aumentaron en un 50% el tráfico del sitio en tres meses. También trabajo con integración de IA, automatización y herramientas low-code como Retool y Bubble.',
   'about.personal':
     'Me formé en Coderhouse y trabajo en inglés a nivel C1. Lejos del teclado juego al pádel y colecciono cartas y juegos de mesa, y me interesan hace años la estética japonesa, la cyberpunk y los autos deportivos, así que no te sorprendas si alguna de estas cosas aparece en mis side projects.',
 

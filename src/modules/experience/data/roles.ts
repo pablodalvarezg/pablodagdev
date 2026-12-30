@@ -8,12 +8,18 @@ const ROLES: readonly Role[] = [
   {
     id: 'assisted-living',
     company: 'Assisted Living Magazine',
-    // One tenure, not two: the Tech Lead promotion in 06/2026 added the team to
-    // the same job rather than replacing it, so it is one bar and the date lives
-    // in the summary.
+    title: 'Software Developer',
+    start: '2026-09',
+    end: null,
+  },
+  {
+    id: 'assisted-living-lead',
+    company: 'Assisted Living Magazine',
+    // Starts with the job, not with the promotion: leading the team in 06/2026
+    // was added to the development work, so that date lives in the summary.
     title: 'Tech Lead & Software Developer',
     start: '2025-07',
-    end: null,
+    end: '2026-09',
   },
   {
     id: 'sidetool',
